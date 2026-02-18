@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#071025"/>
+  <g fill="url(#g)">
+    <rect x="60" y="60" width="680" height="420" rx="18" opacity="0.12"/>
+    <circle cx="220" cy="300" r="90" opacity="0.18"/>
+    <rect x="360" y="180" width="320" height="200" rx="12" opacity="0.18"/>
+  </g>
+  <text x="50%" y="520" fill="#9fbcff" font-family="Poppins, sans-serif" font-size="24" text-anchor="middle">ByteMaster Solution — Diseño & Tecnología</text>
+</svg>

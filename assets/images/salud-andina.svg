@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#071025"/>
+  <rect x="60" y="60" width="1080" height="680" rx="18" fill="url(#g)" opacity="0.12"/>
+  <g fill="#fff" font-family="Poppins, sans-serif">
+    <text x="90" y="160" font-size="44" font-weight="700">Salud Andina</text>
+    <text x="90" y="220" font-size="20" fill="#cfe6ff">Plataforma para profesionales de la salud</text>
+  </g>
+</svg>
